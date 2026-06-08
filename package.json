@@ -1,7 +1,7 @@
 {
   "name": "dojo-website-tests",
   "version": "1.0.0",
-  "description": "Test suite for Dojo 1.4.0 website with Backbone.js todo application",
+  "description": "Test suite for Dojo 1.14.0 website with Backbone.js todo application",
   "scripts": {
     "test": "playwright test --project=chromium --config=config/playwright.config.js",
     "test:unit": "echo 'Opening unit tests in browser...' && open tests/unit/test-suite.html || xdg-open tests/unit/test-suite.html || start tests/unit/test-suite.html",
